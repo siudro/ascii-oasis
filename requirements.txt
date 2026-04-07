@@ -1,0 +1,6 @@
+# واحة الابتكار — ASCII Camera
+# All dependencies are bundled with OpenCV — no external models needed.
+flask>=2.3.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+Werkzeug>=2.3.0
